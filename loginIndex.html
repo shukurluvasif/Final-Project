@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SukurluKargo</title>
+    <link rel="stylesheet" href="Styles/loginStyle.css">
+    <link rel="icon" type="image/x-icon" href="Photos/homephotos/logoIcon.png">
+</head>
+<body>
+    <header>
+        <div class="header-container-main">
+            <div class="header-container">
+                <div class="burger-menu">
+                    <img src="Photos/contactPhotos/burger-menu.png" alt="burger menu">
+                </div>
+                <div class="logo">
+                    <a href="index.html" class="logo-name">
+                         SukurluKargo
+                    </a>
+                </div>
+                <div class="menu-login">
+                    <div class="menu">
+                        <a href="index.html" class="menu-text">Home</a>
+                        <a href="tariffintex.html" class="menu-text">Tariff</a>
+                        <a href="shopsIndex.html" class="menu-text">Shops</a>
+                        <a href="conactIndex.html" class="menu-text">Contact</a>
+                    </div>
+                    <div class="login">
+                        <a href="loginIndex.html">Login</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-mobile dis-none">
+                <a href="index.html" class="menu-text">Home</a>
+                <a href="tariffintex.html" class="menu-text">Tariff</a>
+                <a href="shopsIndex.html" class="menu-text">Shops</a>
+                <a href="conactIndex.html" class="menu-text">Contact</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="login-container">
+            <h2>Giriş</h2>
+            <form class="login-form">
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" class="email" name="email" required>
+                </div>
+            <div class="form-group">
+                <label>Şifrə</label>
+                <input type="password" id="password" name="password" required>
+                <br>
+                <input type="checkbox" id="show-password"> Şifrəni göstər
+            </div>
+            <a href="index.html"><button type="submit">Daxil ol</button></a>
+        </form>
+        <div class="register">Qeydiyyatdan keçməmisiniz? <a href="registerIndex.html">Qeydiyyat</a></div>
+        <div class="message"></div>
+    </div>
+    <script src="Js/loginApp.js"></script>
+</main>
+</body>
+</html>
